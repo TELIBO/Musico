@@ -73,4 +73,6 @@ io.on("connection", (socket) => {
     });
 });
 
-httpServer.listen(port,()=>console.log(`server started on ${port}`));
+httpServer.listen(10000 , "0.0.0.0", () => {
+    console.log(`Server started on ${port}`);
+});
